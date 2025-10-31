@@ -1,0 +1,16 @@
+
+/* Style all Font Awesome icons */
+i {
+  font-size: 30px;
+  color: #007bff;
+  margin: 10px;
+}
+
+/* Style specific icons */
+.github i {
+  color: black;
+}
+
+.linkedIn i {
+  color: #0e76a8;
+}
